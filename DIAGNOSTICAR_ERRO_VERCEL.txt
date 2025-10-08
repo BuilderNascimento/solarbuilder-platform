@@ -1,0 +1,145 @@
+═══════════════════════════════════════════════════════════
+🚨 DIAGNOSTICANDO ERRO NA VERCEL
+═══════════════════════════════════════════════════════════
+
+Você está vendo a página de erros da Vercel, isso significa:
+❌ Deploy falhou ou está com problema
+🔍 Precisamos investigar o que aconteceu
+
+═══════════════════════════════════════════════════════════
+PASSO 1: VERIFICAR BUILD LOGS
+═══════════════════════════════════════════════════════════
+
+1. No dashboard da Vercel, clique no seu projeto "NOVAERAENERGIA"
+
+2. Vá na aba "Deployments" (ou "Functions")
+
+3. Clique no último deploy (mais recente)
+
+4. Role para baixo e procure "Build Logs" ou "Function Logs"
+
+5. Procure por erros em vermelho como:
+   ❌ "Build failed"
+   ❌ "Error: Cannot find module"
+   ❌ "SyntaxError"
+   ❌ "Environment variable missing"
+   ❌ "Firebase initialization failed"
+
+6. ME COPIE TODO o erro que aparecer!
+
+═══════════════════════════════════════════════════════════
+PASSO 2: VERIFICAR CONFIGURAÇÕES
+═══════════════════════════════════════════════════════════
+
+No dashboard da Vercel, vá em "Settings" → "General":
+
+Verifique se está assim:
+
+┌────────────────────────────────────────────────────────┐
+│ Framework Preset: Next.js                             │
+│ Build Command: npm run build                          │
+│ Output Directory: .next                               │
+│ Install Command: npm install                          │
+│ Root Directory: ./                                    │
+│ Node.js Version: 18.x (ou 20.x)                      │
+└────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════
+PASSO 3: VERIFICAR VARIÁVEIS DE AMBIENTE
+═══════════════════════════════════════════════════════════
+
+1. Vercel → Settings → Environment Variables
+
+2. Verifique se tem TODAS as 6 variáveis:
+
+□ NEXT_PUBLIC_FIREBASE_API_KEY
+□ NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN  
+□ NEXT_PUBLIC_FIREBASE_PROJECT_ID
+□ NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET
+□ NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID
+□ NEXT_PUBLIC_FIREBASE_APP_ID
+
+3. Se alguma estiver faltando, adicione!
+
+═══════════════════════════════════════════════════════════
+PASSO 4: TESTAR BUILD LOCAL
+═══════════════════════════════════════════════════════════
+
+Vamos testar se o problema é local ou na Vercel:
+
+1. Terminal nesta pasta
+2. Execute: npm run build
+3. Me mande o resultado completo!
+
+═══════════════════════════════════════════════════════════
+POSSÍVEIS CAUSAS DO ERRO
+═══════════════════════════════════════════════════════════
+
+❌ Firebase não configurado
+   → Variáveis de ambiente faltando
+   → Firebase não inicializa
+
+❌ Erro de sintaxe no código
+   → Build falha
+   → Deploy não completa
+
+❌ Dependência faltando
+   → package.json incompleto
+   → Módulo não encontrado
+
+❌ Configuração Next.js incorreta
+   → next.config.js com erro
+   → Rotas não funcionam
+
+❌ Problema de permissão
+   → Vercel não consegue acessar arquivos
+   → Build bloqueado
+
+═══════════════════════════════════════════════════════════
+SOLUÇÃO RÁPIDA: REDEPLOY LIMPO
+═══════════════════════════════════════════════════════════
+
+Se não conseguir identificar o erro:
+
+1. Vercel → Deployments
+2. Clique nos 3 pontinhos do último deploy
+3. Selecione "Redeploy"
+4. Aguarde o novo build
+
+═══════════════════════════════════════════════════════════
+SOLUÇÃO ALTERNATIVA: NOVO PROJETO
+═══════════════════════════════════════════════════════════
+
+Se nada funcionar:
+
+1. Delete o projeto atual na Vercel
+2. Crie um novo projeto
+3. Importe do GitHub novamente
+4. Configure as variáveis
+5. Deploy
+
+═══════════════════════════════════════════════════════════
+TESTE RÁPIDO AGORA
+═══════════════════════════════════════════════════════════
+
+Execute este comando e me mande o resultado:
+
+npm run build
+
+Se der erro, me mande o erro completo.
+Se funcionar, o problema é na Vercel.
+
+═══════════════════════════════════════════════════════════
+PRÓXIMO PASSO
+═══════════════════════════════════════════════════════════
+
+👉 ME MANDE:
+
+1. Build Logs da Vercel (se conseguir acessar)
+2. Resultado de: npm run build (localmente)
+3. Screenshot das configurações da Vercel (se possível)
+
+Com isso, vou identificar exatamente o problema! 🎯
+
+═══════════════════════════════════════════════════════════
+
