@@ -1,0 +1,64 @@
+COPIE TODO ESTE CONTEÚDO E CRIE O ARQUIVO .env.local
+
+========================================
+PASSO 1: CRIAR O ARQUIVO
+========================================
+
+1. Abra o VSCode ou Notepad
+2. Cole o conteúdo abaixo (entre as linhas -----)
+3. Salve como: .env.local
+4. Local: C:\Users\Antonio Nascimento\Desktop\ENERGIA SOLAR NOVO\.env.local
+
+========================================
+CONTEÚDO DO ARQUIVO .env.local
+========================================
+-----COPIE DAQUI-----
+NEXT_PUBLIC_FIREBASE_API_KEY=AIzaSyC24G4iYiTAkb_rusqZbhibSwuDpC71dqI
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=energia-solar-2234c.firebaseapp.com
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=energia-solar-2234c
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=energia-solar-2234c.firebasestorage.app
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=483337748223
+NEXT_PUBLIC_FIREBASE_APP_ID=1:483337748223:web:71e3efaa15b0cd0297d6ca
+-----ATÉ AQUI-----
+
+========================================
+PASSO 2: REINICIAR O SERVIDOR
+========================================
+
+Depois de criar o arquivo:
+
+1. No terminal onde está rodando npm run dev
+2. Pressione: Ctrl + C (para parar o servidor)
+3. Execute de novo: npm run dev
+
+========================================
+PASSO 3: CONFIGURAR REGRAS DO FIREBASE
+========================================
+
+1. Acesse: https://console.firebase.google.com/
+2. Projeto: "Energia Solar" (energia-solar-2234c)
+3. Menu lateral: "Firestore Database"
+4. Aba: "Regras"
+5. APAGUE TUDO e cole:
+
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /{document=**} {
+      allow read, write: if false;
+    }
+    match /leads/{leadId} {
+      allow create: if true;
+      allow read, update, delete: if false;
+    }
+  }
+}
+
+6. Clique em "Publicar"
+
+========================================
+PRONTO!
+========================================
+
+Agora teste a calculadora de novo e os leads serão salvos!
+

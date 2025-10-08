@@ -1,0 +1,183 @@
+═══════════════════════════════════════════════════════════
+🚀 DEPLOY - PASSO A PASSO SIMPLIFICADO
+═══════════════════════════════════════════════════════════
+
+📋 GUIA RÁPIDO PARA COLOCAR O SITE NO AR
+
+═══════════════════════════════════════════════════════════
+PARTE 1: GITHUB (Salvar código na nuvem)
+═══════════════════════════════════════════════════════════
+
+1️⃣ CRIAR REPOSITÓRIO NO GITHUB
+   
+   a) Acesse: https://github.com/new
+   b) Preencha:
+      Nome: energia-solar-nova-era
+      Visibilidade: ⦿ Private
+   c) NÃO marque nenhuma opção (README, .gitignore, etc)
+   d) Clique: "Create repository"
+   e) COPIE a URL que aparece (algo como):
+      https://github.com/SEU_USUARIO/energia-solar-nova-era.git
+
+═══════════════════════════════════════════════════════════
+
+2️⃣ ENVIAR CÓDIGO PARA GITHUB
+
+   Abra o terminal nesta pasta e execute:
+
+   ┌─────────────────────────────────────────────────────┐
+   │ git init                                            │
+   │ git add .                                           │
+   │ git commit -m "feat: deploy inicial"               │
+   │ git remote add origin URL_DO_SEU_REPOSITORIO       │
+   │ git branch -M main                                  │
+   │ git push -u origin main                            │
+   └─────────────────────────────────────────────────────┘
+
+   ⚠️ Substitua URL_DO_SEU_REPOSITORIO pela URL copiada!
+
+   Na primeira vez, vai pedir:
+   - Usuário do GitHub
+   - Senha (ou Token)
+
+   ✅ PRONTO! Código está no GitHub!
+
+═══════════════════════════════════════════════════════════
+PARTE 2: VERCEL (Colocar site no ar)
+═══════════════════════════════════════════════════════════
+
+3️⃣ CRIAR CONTA NA VERCEL
+
+   a) Acesse: https://vercel.com
+   b) Clique: "Sign Up"
+   c) Escolha: "Continue with GitHub"
+   d) Autorize a Vercel
+
+═══════════════════════════════════════════════════════════
+
+4️⃣ IMPORTAR PROJETO
+
+   a) No dashboard da Vercel:
+      Clique: "Add New" → "Project"
+   
+   b) Procure: energia-solar-nova-era
+   
+   c) Clique: "Import"
+
+═══════════════════════════════════════════════════════════
+
+5️⃣ CONFIGURAR VARIÁVEIS DE AMBIENTE
+
+   ⚠️ CRÍTICO! Sem isso o Firebase não funciona!
+
+   Na seção "Environment Variables", adicione TODAS:
+
+   ┌─────────────────────────────────────────────────────┐
+   │ Name: NEXT_PUBLIC_FIREBASE_API_KEY                 │
+   │ Value: AIzaSyC24G4iYiTAkb_rusqZbhibSwuDpC71dqI     │
+   └─────────────────────────────────────────────────────┘
+
+   ┌─────────────────────────────────────────────────────┐
+   │ Name: NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN             │
+   │ Value: energia-solar-2234c.firebaseapp.com         │
+   └─────────────────────────────────────────────────────┘
+
+   ┌─────────────────────────────────────────────────────┐
+   │ Name: NEXT_PUBLIC_FIREBASE_PROJECT_ID              │
+   │ Value: energia-solar-2234c                         │
+   └─────────────────────────────────────────────────────┘
+
+   ┌─────────────────────────────────────────────────────┐
+   │ Name: NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET          │
+   │ Value: energia-solar-2234c.firebasestorage.app     │
+   └─────────────────────────────────────────────────────┘
+
+   ┌─────────────────────────────────────────────────────┐
+   │ Name: NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID     │
+   │ Value: 483337748223                                │
+   └─────────────────────────────────────────────────────┘
+
+   ┌─────────────────────────────────────────────────────┐
+   │ Name: NEXT_PUBLIC_FIREBASE_APP_ID                  │
+   │ Value: 1:483337748223:web:71e3efaa15b0cd0297d6ca   │
+   └─────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════
+
+6️⃣ FAZER DEPLOY
+
+   a) Clique: "Deploy"
+   b) Aguarde 2-5 minutos ☕
+   c) ✅ Deploy concluído!
+
+   Você receberá uma URL tipo:
+   https://energia-solar-nova-era.vercel.app
+
+═══════════════════════════════════════════════════════════
+PARTE 3: FIREBASE (Autorizar domínio)
+═══════════════════════════════════════════════════════════
+
+7️⃣ AUTORIZAR DOMÍNIO NO FIREBASE
+
+   a) Acesse: https://console.firebase.google.com
+   b) Projeto: energia-solar-2234c
+   c) Menu: Authentication → Settings
+   d) Role até: "Authorized domains"
+   e) Clique: "Add domain"
+   f) Cole: energia-solar-nova-era.vercel.app
+   g) Salve
+
+   ✅ PRONTO! Site está no ar!
+
+═══════════════════════════════════════════════════════════
+TESTAR O SITE
+═══════════════════════════════════════════════════════════
+
+□ Acesse: https://energia-solar-nova-era.vercel.app
+□ Site abre?
+□ Calculadora funciona?
+□ Preencha e calcule
+□ Firebase salva? (cheque console Firebase)
+□ Dashboard abre? (/admin/login)
+□ Login: admin / novaera2024
+
+═══════════════════════════════════════════════════════════
+ATUALIZAÇÕES FUTURAS
+═══════════════════════════════════════════════════════════
+
+Quando fizer mudanças no código:
+
+┌─────────────────────────────────────────────────────┐
+│ git add .                                           │
+│ git commit -m "feat: descrição da mudança"         │
+│ git push                                            │
+└─────────────────────────────────────────────────────┘
+
+⚡ Vercel detecta e faz deploy automático!
+
+═══════════════════════════════════════════════════════════
+PROBLEMAS COMUNS
+═══════════════════════════════════════════════════════════
+
+❌ Build falhou
+   → Verifique variáveis de ambiente na Vercel
+
+❌ Firebase não funciona
+   → Verifique domínio autorizado no Firebase
+   → Verifique todas as 6 variáveis na Vercel
+
+❌ 404 no dashboard
+   → Acesse: /admin/login (com barra)
+
+❌ Git pede senha
+   → Use Personal Access Token:
+     https://github.com/settings/tokens
+
+═══════════════════════════════════════════════════════════
+DOCUMENTAÇÃO COMPLETA
+═══════════════════════════════════════════════════════════
+
+Ver arquivo: DEPLOY_GITHUB_VERCEL.md
+
+═══════════════════════════════════════════════════════════
+

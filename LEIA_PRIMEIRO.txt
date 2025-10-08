@@ -1,0 +1,136 @@
+═══════════════════════════════════════════════════════════
+🌞 NOVA ERA ENERGIA SOLAR - LEIA PRIMEIRO
+═══════════════════════════════════════════════════════════
+
+VERSÃO: v1.0 | DATA: 08/10/2024 | STATUS: ✅ FUNCIONAL
+
+═══════════════════════════════════════════════════════════
+🚀 INICIAR O SISTEMA
+═══════════════════════════════════════════════════════════
+
+1. Abrir terminal nesta pasta
+2. Executar: npm run dev
+3. Abrir: http://localhost:3000
+
+Se der erro, ver: RESTAURACAO_RAPIDA.txt
+
+═══════════════════════════════════════════════════════════
+🔐 ACESSAR DASHBOARD ADMIN
+═══════════════════════════════════════════════════════════
+
+URL: http://localhost:3000/admin/login
+Usuário: admin
+Senha: novaera2024
+
+═══════════════════════════════════════════════════════════
+📱 WHATSAPP BUSINESS
+═══════════════════════════════════════════════════════════
+
+Número configurado: 5514998205972
+
+═══════════════════════════════════════════════════════════
+🔥 FIREBASE
+═══════════════════════════════════════════════════════════
+
+Projeto: energia-solar-2234c
+Console: https://console.firebase.google.com
+Credenciais: .env.local (na raiz do projeto)
+
+═══════════════════════════════════════════════════════════
+📚 DOCUMENTAÇÃO
+═══════════════════════════════════════════════════════════
+
+RESTAURACAO_RAPIDA.txt     → Guia de emergência (problemas)
+CHECKPOINT_BACKUP.md        → Documentação completa do sistema
+FORMULAS_TECNICAS.md        → Fórmulas de cálculo detalhadas
+VERSION.txt                 → Versão e histórico
+DASHBOARD_FILTROS_ADICIONADOS.md → Guia de filtros
+
+═══════════════════════════════════════════════════════════
+✅ O QUE ESTÁ FUNCIONANDO
+═══════════════════════════════════════════════════════════
+
+✅ Website completo
+✅ Calculadora solar (fórmulas técnicas precisas)
+✅ Firebase (captura de leads automática)
+✅ Dashboard admin (visualização, filtros, exportação)
+✅ Filtros por data (Hoje, Semana, Mês, Ano, Personalizado)
+✅ Limpar/Restaurar visualização
+✅ 4 tipos: Residencial, Comercial, Rural, Industrial
+✅ WhatsApp integration
+
+═══════════════════════════════════════════════════════════
+🎯 FUNCIONALIDADES DA CALCULADORA
+═══════════════════════════════════════════════════════════
+
+✅ Tarifas reais por estado (27 UFs)
+✅ HSP (irradiação solar) por região
+✅ Taxa mínima de disponibilidade
+✅ Dimensionamento técnico (kWp + módulos 570W)
+✅ Payback realista
+✅ CO2 e árvores equivalentes
+
+═══════════════════════════════════════════════════════════
+🎨 DASHBOARD - FILTROS
+═══════════════════════════════════════════════════════════
+
+🔍 Busca: por nome, telefone, email, localização
+📊 Tipo: Residencial | Comercial | Rural | Industrial
+📅 Data: Hoje | Semana | Mês | Ano | Personalizado
+📥 Exportar: CSV com todos os dados
+🗑️ Limpar: Ocultar leads (reversível)
+👁️ Restaurar: Mostrar leads ocultos
+🔄 Auto-refresh: A cada 30 segundos
+
+═══════════════════════════════════════════════════════════
+⚠️ ARQUIVOS CRÍTICOS (NÃO APAGAR)
+═══════════════════════════════════════════════════════════
+
+.env.local                      → Credenciais Firebase
+components/Hero.tsx             → Calculadora solar
+lib/firebase.ts                 → Configuração Firebase
+app/admin/dashboard/page.tsx    → Dashboard admin
+app/admin/login/page.tsx        → Login admin
+
+═══════════════════════════════════════════════════════════
+🆘 AJUDA RÁPIDA
+═══════════════════════════════════════════════════════════
+
+Problema: Servidor não inicia
+Solução: Get-Process node | Stop-Process -Force
+         npm run dev
+
+Problema: Firebase não funciona
+Solução: Verificar .env.local existe
+         Reiniciar servidor
+
+Problema: Dashboard não abre
+Solução: Limpar localStorage (F12)
+         Login: admin/novaera2024
+
+═══════════════════════════════════════════════════════════
+💾 BACKUP
+═══════════════════════════════════════════════════════════
+
+ESTE É UM CHECKPOINT ESTÁVEL!
+
+Se fizer mudanças grandes, faça backup da pasta:
+"ENERGIA SOLAR NOVO" → "ENERGIA SOLAR NOVO - BACKUP"
+
+═══════════════════════════════════════════════════════════
+📞 CONTATOS/LINKS
+═══════════════════════════════════════════════════════════
+
+WhatsApp: 5514998205972
+Firebase: https://console.firebase.google.com/project/energia-solar-2234c
+Site: http://localhost:3000
+Admin: http://localhost:3000/admin/login
+
+═══════════════════════════════════════════════════════════
+
+🎉 TUDO PRONTO! Sistema 100% funcional!
+
+Dúvidas? Consulte: CHECKPOINT_BACKUP.md
+
+═══════════════════════════════════════════════════════════
+

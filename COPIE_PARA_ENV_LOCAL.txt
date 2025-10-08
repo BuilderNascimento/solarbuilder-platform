@@ -1,0 +1,37 @@
+═══════════════════════════════════════════════════════════════
+🔥 COPIE ESTE CONTEÚDO PARA O ARQUIVO .env.local
+═══════════════════════════════════════════════════════════════
+
+INSTRUÇÕES:
+1. No VS Code, crie um novo arquivo na RAIZ do projeto
+2. Nome do arquivo: .env.local (COM O PONTO NA FRENTE!)
+3. Cole EXATAMENTE o conteúdo abaixo:
+
+─────────────────────────────────────────────────────────────
+COPIE DAQUI ⬇️
+─────────────────────────────────────────────────────────────
+
+NEXT_PUBLIC_FIREBASE_API_KEY=AIzaSyC24G4iYiTAkb_rusqZbhibSwuDpC71dqI
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=energia-solar-2234c.firebaseapp.com
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=energia-solar-2234c
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=energia-solar-2234c.firebasestorage.app
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=483337748223
+NEXT_PUBLIC_FIREBASE_APP_ID=1:483337748223:web:71e3efaa15b0cd0297d6ca
+
+─────────────────────────────────────────────────────────────
+ATÉ AQUI ⬆️
+─────────────────────────────────────────────────────────────
+
+4. SALVE o arquivo (Ctrl+S)
+5. Volte aqui e me avise!
+
+═══════════════════════════════════════════════════════════════
+
+⚠️ IMPORTANTE: 
+- NÃO adicione espaços extras
+- NÃO adicione aspas
+- NÃO pule linhas
+- Cada linha deve começar com NEXT_PUBLIC_
+
+═══════════════════════════════════════════════════════════════
+

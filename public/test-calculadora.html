@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Teste Calculadora</title>
+    <style>
+        body { font-family: Arial; padding: 20px; }
+        input, select { margin: 10px 0; padding: 10px; width: 300px; display: block; }
+        button { padding: 15px 30px; background: #f59e0b; color: white; border: none; cursor: pointer; }
+        #resultado { margin-top: 20px; padding: 20px; background: #f3f4f6; }
+    </style>
+</head>
+<body>
+    <h1>🧪 Teste da Calculadora Solar</h1>
+    
+    <form id="testForm">
+        <input type="number" id="contaLuz" placeholder="Valor da conta (ex: 350)" required>
+        <input type="text" id="localizacao" placeholder="Localização (ex: Garça/SP)" required>
+        <select id="tipo" required>
+            <option value="">Selecione o tipo</option>
+            <option value="Residencial">Residencial</option>
+            <option value="Comercial">Comercial</option>
+        </select>
+        <input type="text" id="nome" placeholder="Nome" required>
+        <input type="tel" id="whatsapp" placeholder="WhatsApp" required>
+        <input type="email" id="email" placeholder="Email (opcional)">
+        <button type="submit">Calcular</button>
+    </form>
+    
+    <div id="resultado"></div>
+    
+    <script type="module">
+        // Importar Firebase
+        import { initializeApp } from 'https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js';
+        import { getFirestore, collection, addDoc, serverTimestamp } from 'https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js';
+        
+        // Configuração do Firebase
+        const firebaseConfig = {
+            apiKey: "AIzaSyC24G4iYiTAkb_rusqZbhibSwuDpC71dqI",
+            authDomain: "energia-solar-2234c.firebaseapp.com",
+            projectId: "energia-solar-2234c",
+            storageBucket: "energia-solar-2234c.firebasestorage.app",
+            messagingSenderId: "483337748223",
+            appId: "1:483337748223:web:71e3efaa15b0cd0297d6ca"
+        };
+        
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+        
+        document.getElementById('testForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const valorConta = parseFloat(document.getElementById('contaLuz').value);
+            const localizacao = document.getElementById('localizacao').value;
+            const tipo = document.getElementById('tipo').value;
+            const nome = document.getElementById('nome').value;
+            const whatsapp = document.getElementById('whatsapp').value;
+            const email = document.getElementById('email').value;
+            
+            // Calcular economia
+            const economyPerMonth = valorConta * 0.70;
+            const economyPerYear = economyPerMonth * 12;
+            const estimatedInvestment = valorConta * 40;
+            const investmentReturn = estimatedInvestment / economyPerYear;
+            const avgKwhPerMonth = valorConta / 0.75;
+            const co2Reduction = avgKwhPerMonth * 12 * 0.5;
+            const treesEquivalent = Math.ceil(co2Reduction / 20);
+            
+            // Mostrar resultados
+            document.getElementById('resultado').innerHTML = `
+                <h2>✅ Resultados:</h2>
+                <p><strong>Economia mensal:</strong> R$ ${economyPerMonth.toFixed(2)}</p>
+                <p><strong>Economia anual:</strong> R$ ${economyPerYear.toFixed(2)}</p>
+                <p><strong>Retorno do investimento:</strong> ${investmentReturn.toFixed(1)} anos</p>
+                <p><strong>Redução de CO2:</strong> ${co2Reduction.toFixed(0)} kg/ano</p>
+                <p><strong>Equivalente em árvores:</strong> ${treesEquivalent} árvores</p>
+                <p><strong>Status Firebase:</strong> Salvando...</p>
+            `;
+            
+            try {
+                // Salvar no Firebase
+                const docRef = await addDoc(collection(db, 'leads'), {
+                    contaLuz: valorConta.toString(),
+                    localizacao,
+                    tipo,
+                    nome,
+                    whatsapp,
+                    email,
+                    economyPerMonth,
+                    economyPerYear,
+                    investmentReturn,
+                    co2Reduction,
+                    treesEquivalent,
+                    source: 'teste-calculadora',
+                    createdAt: serverTimestamp(),
+                    status: 'novo',
+                    platform: 'teste'
+                });
+                
+                document.getElementById('resultado').innerHTML += `<p><strong style="color: green;">✅ Lead salvo com sucesso! ID: ${docRef.id}</strong></p>`;
+                console.log('Lead salvo:', docRef.id);
+                
+            } catch (error) {
+                document.getElementById('resultado').innerHTML += `<p><strong style="color: red;">❌ Erro ao salvar: ${error.message}</strong></p>`;
+                console.error('Erro:', error);
+            }
+        });
+    </script>
+</body>
+</html>
+

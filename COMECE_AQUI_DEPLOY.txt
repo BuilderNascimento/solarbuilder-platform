@@ -1,0 +1,132 @@
+═══════════════════════════════════════════════════════════
+🎯 COMECE AQUI - DEPLOY EM 3 ETAPAS
+═══════════════════════════════════════════════════════════
+
+✅ Git instalado: v2.51.0
+✅ Projeto pronto para deploy
+✅ .gitignore criado (protege .env.local)
+
+═══════════════════════════════════════════════════════════
+ETAPA 1: CRIAR REPOSITÓRIO NO GITHUB (5 minutos)
+═══════════════════════════════════════════════════════════
+
+1. Abra: https://github.com/new
+
+2. Preencha:
+   ┌────────────────────────────────────────────────┐
+   │ Repository name: energia-solar-nova-era        │
+   │ Description: Calculadora Solar + Dashboard     │
+   │ Visibility: ⦿ Private (recomendado)           │
+   │                                                 │
+   │ NÃO MARQUE:                                    │
+   │ □ Add a README file                            │
+   │ □ Add .gitignore                               │
+   │ □ Choose a license                             │
+   └────────────────────────────────────────────────┘
+
+3. Clique: "Create repository"
+
+4. COPIE a URL que aparece:
+   https://github.com/SEU_USUARIO/energia-solar-nova-era.git
+
+5. Me avise: "repositório criado" e me passe a URL
+
+═══════════════════════════════════════════════════════════
+ETAPA 2: ENVIAR CÓDIGO PARA GITHUB (eu faço para você)
+═══════════════════════════════════════════════════════════
+
+Depois que criar o repositório, me passe a URL e eu executo:
+
+□ git init
+□ git add .
+□ git commit -m "feat: deploy inicial"
+□ git remote add origin [SUA_URL]
+□ git branch -M main
+□ git push -u origin main
+
+═══════════════════════════════════════════════════════════
+ETAPA 3: DEPLOY NA VERCEL (10 minutos)
+═══════════════════════════════════════════════════════════
+
+Depois do código no GitHub:
+
+1. Acesse: https://vercel.com
+
+2. Clique: "Continue with GitHub"
+
+3. Clique: "Add New" → "Project"
+
+4. Procure: energia-solar-nova-era
+
+5. Clique: "Import"
+
+6. ⚠️ IMPORTANTE: Adicione as variáveis de ambiente!
+   
+   Abra o arquivo: VARIAVEIS_AMBIENTE_VERCEL.txt
+   Copie e cole TODAS as 6 variáveis na Vercel
+
+7. Clique: "Deploy"
+
+8. Aguarde 2-5 minutos ☕
+
+9. ✅ PRONTO! Site no ar!
+
+═══════════════════════════════════════════════════════════
+PÓS-DEPLOY: AUTORIZAR DOMÍNIO NO FIREBASE
+═══════════════════════════════════════════════════════════
+
+1. Copie a URL do site da Vercel:
+   Ex: energia-solar-nova-era.vercel.app
+
+2. Acesse: https://console.firebase.google.com
+
+3. Projeto: energia-solar-2234c
+
+4. Menu: Authentication → Settings
+
+5. Role até: "Authorized domains"
+
+6. Clique: "Add domain"
+
+7. Cole a URL da Vercel (SEM https://)
+
+8. Salve
+
+✅ PRONTO! Tudo funcionando!
+
+═══════════════════════════════════════════════════════════
+ARQUIVOS DE APOIO
+═══════════════════════════════════════════════════════════
+
+📋 DEPLOY_PASSO_A_PASSO.txt
+   → Guia simplificado
+
+📋 DEPLOY_GITHUB_VERCEL.md
+   → Guia completo e detalhado
+
+📋 VARIAVEIS_AMBIENTE_VERCEL.txt
+   → Variáveis para copiar/colar na Vercel
+
+═══════════════════════════════════════════════════════════
+STATUS ATUAL
+═══════════════════════════════════════════════════════════
+
+✅ Git instalado
+✅ .gitignore criado
+✅ Projeto pronto
+⏳ Aguardando criar repositório GitHub
+⏳ Aguardando URL do repositório
+⏳ Aguardando deploy Vercel
+
+═══════════════════════════════════════════════════════════
+PRÓXIMO PASSO
+═══════════════════════════════════════════════════════════
+
+👉 CRIAR REPOSITÓRIO NO GITHUB AGORA
+
+Acesse: https://github.com/new
+
+Depois me avise: "criei o repositório, a URL é: ..."
+
+═══════════════════════════════════════════════════════════
+
