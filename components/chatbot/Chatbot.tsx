@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { FaRobot, FaTimes, FaComment, FaComments } from 'react-icons/fa'
+import { FaRobot, FaTimes, FaComment, FaComments, FaWhatsapp } from 'react-icons/fa'
 import ChatWindow from './ChatWindow'
 
 const Chatbot: React.FC = () => {
@@ -69,13 +69,13 @@ const Chatbot: React.FC = () => {
             animate={{ scale: 1, opacity: 1 }}
             exit={{ scale: 0, opacity: 0 }}
             transition={{ duration: 0.3, type: "spring" }}
-            className="fixed bottom-6 right-6 z-40"
+            className="fixed bottom-6 right-6 z-50"
           >
             <motion.button
               onClick={handleToggleChat}
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}
-              className="relative w-16 h-16 bg-gradient-to-r from-primary-500 to-primary-600 text-white rounded-full shadow-2xl shadow-primary-500/50 hover:shadow-primary-500/80 transition-all duration-300 flex items-center justify-center group"
+              className="relative w-16 h-16 bg-gradient-to-r from-green-500 to-green-600 text-white rounded-full shadow-2xl shadow-green-500/50 hover:shadow-green-500/80 transition-all duration-300 flex items-center justify-center group"
             >
               {/* Unread indicator */}
               {unreadCount > 0 && (
@@ -88,8 +88,8 @@ const Chatbot: React.FC = () => {
                 </motion.div>
               )}
 
-              {/* Main icon */}
-              <FaRobot className="text-2xl group-hover:scale-110 transition-transform duration-300" />
+              {/* Main icon - WhatsApp */}
+              <FaWhatsapp className="text-3xl group-hover:scale-110 transition-transform duration-300" />
 
               {/* Pulse animation */}
               <motion.div
@@ -106,7 +106,7 @@ const Chatbot: React.FC = () => {
               transition={{ delay: 1 }}
               className="absolute right-20 top-1/2 -translate-y-1/2 bg-gray-900 text-white px-3 py-2 rounded-lg text-sm whitespace-nowrap shadow-lg"
             >
-              💬 Precisa de ajuda? Fale comigo!
+              💬 Fale Conosco!
               <div className="absolute right-0 top-1/2 -translate-y-1/2 translate-x-1 w-0 h-0 border-l-4 border-l-gray-900 border-t-4 border-t-transparent border-b-4 border-b-transparent" />
             </motion.div>
           </motion.div>

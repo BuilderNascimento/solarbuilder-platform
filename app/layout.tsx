@@ -3,7 +3,6 @@ import { Inter } from 'next/font/google'
 import './globals.css'
 import Header from '@/components/Header'
 import Footer from '@/components/Footer'
-import WhatsAppButton from '@/components/WhatsAppButton'
 import Analytics from '@/components/Analytics'
 import Chatbot from '@/components/chatbot/Chatbot'
 
@@ -36,7 +35,6 @@ export default function RootLayout({
           {children}
         </main>
         <Footer />
-        <WhatsAppButton />
         <Chatbot />
       </body>
     </html>
