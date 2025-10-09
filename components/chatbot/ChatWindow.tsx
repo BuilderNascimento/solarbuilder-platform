@@ -60,12 +60,22 @@ const ChatWindow: React.FC<ChatWindowProps> = ({ isOpen, onClose, onMinimize }) 
 
   return (
     <AnimatePresence>
+      {/* Overlay para fechar clicando fora */}
+      <motion.div
+        initial={{ opacity: 0 }}
+        animate={{ opacity: 1 }}
+        exit={{ opacity: 0 }}
+        onClick={onClose}
+        className="fixed inset-0 bg-black/20 z-40"
+      />
+      
       <motion.div
         initial={{ opacity: 0, scale: 0.8, y: 20 }}
         animate={{ opacity: 1, scale: 1, y: 0 }}
         exit={{ opacity: 0, scale: 0.8, y: 20 }}
         transition={{ duration: 0.3, type: "spring", stiffness: 300, damping: 30 }}
         className="fixed bottom-20 right-4 w-96 h-[600px] bg-white rounded-2xl shadow-2xl border border-gray-200 overflow-hidden z-50"
+        onClick={(e) => e.stopPropagation()} // Evita fechar ao clicar dentro do chat
       >
         {/* Header */}
         <div className="bg-gradient-to-r from-primary-500 to-primary-600 text-white p-4 flex items-center justify-between">
@@ -104,10 +114,10 @@ const ChatWindow: React.FC<ChatWindowProps> = ({ isOpen, onClose, onMinimize }) 
               whileHover={{ scale: 1.1 }}
               whileTap={{ scale: 0.9 }}
               onClick={onClose}
-              className="p-2 hover:bg-white/20 rounded-lg transition-colors"
-              title="Fechar"
+              className="p-2 hover:bg-red-500/20 rounded-lg transition-colors"
+              title="Fechar Chat"
             >
-              <FaTimes className="text-sm" />
+              <FaTimes className="text-sm hover:text-red-200" />
             </motion.button>
           </div>
         </div>

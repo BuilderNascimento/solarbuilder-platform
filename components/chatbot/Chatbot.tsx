@@ -43,6 +43,8 @@ const Chatbot: React.FC = () => {
   const handleClose = () => {
     setIsOpen(false)
     setIsMinimized(false)
+    // Limpar o localStorage para permitir reabertura automática
+    localStorage.removeItem('chatbot-interacted')
   }
 
   const handleMinimize = () => {
