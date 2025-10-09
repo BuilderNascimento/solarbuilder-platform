@@ -39,15 +39,15 @@ const Header = () => {
       }`}
     >
       <nav className="container-custom">
-        <div className="flex items-center justify-between h-24">
+        <div className="flex items-center justify-between h-28">
           {/* Logo */}
           <Link href="/" className="flex items-center group">
             <Image 
               src="/logo.png" 
               alt="Nova Era Energia Solar" 
-              width={280} 
-              height={80}
-              className="h-16 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+              width={380} 
+              height={96}
+              className="h-24 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
               priority
             />
           </Link>
