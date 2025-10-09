@@ -123,42 +123,45 @@ const ComoFunciona = () => {
         </motion.div>
 
         <div className="max-w-6xl mx-auto">
-          <div className="flex justify-between items-center mb-12">
-            {steps.map((step, index) => (
-              <div key={index} className="flex items-center flex-1">
-                <motion.button
-                  onClick={() => setActiveStep(index)}
-                  whileHover={{ scale: 1.1 }}
-                  whileTap={{ scale: 0.95 }}
-                  className={`relative z-10 w-20 h-20 rounded-full flex items-center justify-center transition-all duration-300 ${
-                    activeStep >= index 
-                      ? 'bg-gradient-to-br from-primary-500 via-primary-600 to-yellow-400 shadow-2xl shadow-primary-500/50' 
-                      : 'bg-gray-800/50 backdrop-blur-sm border-2 border-gray-700'
-                  }`}
-                >
-                  <step.icon className={`text-3xl ${activeStep >= index ? 'text-white drop-shadow-[0_0_10px_rgba(255,255,255,0.8)]' : 'text-gray-500'}`} />
-                  {activeStep === index && (
-                    <motion.div
-                      className="absolute inset-0 rounded-full border-4 border-yellow-400"
-                      animate={{ scale: [1, 1.3, 1], opacity: [1, 0, 1] }}
-                      transition={{ duration: 2, repeat: Infinity }}
-                    />
-                  )}
-                </motion.button>
-                
-                {index < steps.length - 1 && (
-                  <div className="flex-1 h-2 mx-2 bg-gray-800/50 backdrop-blur-sm rounded-full overflow-hidden">
-                    {activeStep > index && (
+          {/* Progress Steps - Mobile Responsive */}
+          <div className="flex justify-center items-center mb-8 md:mb-12 overflow-x-auto pb-4">
+            <div className="flex items-center gap-2 md:gap-4 min-w-max">
+              {steps.map((step, index) => (
+                <div key={index} className="flex items-center">
+                  <motion.button
+                    onClick={() => setActiveStep(index)}
+                    whileHover={{ scale: 1.05 }}
+                    whileTap={{ scale: 0.95 }}
+                    className={`relative z-10 w-12 h-12 md:w-16 md:h-16 rounded-full flex items-center justify-center transition-all duration-300 ${
+                      activeStep >= index 
+                        ? 'bg-gradient-to-br from-primary-500 via-primary-600 to-yellow-400 shadow-2xl shadow-primary-500/50' 
+                        : 'bg-gray-800/50 backdrop-blur-sm border-2 border-gray-700'
+                    }`}
+                  >
+                    <step.icon className={`text-lg md:text-2xl ${activeStep >= index ? 'text-white drop-shadow-[0_0_10px_rgba(255,255,255,0.8)]' : 'text-gray-500'}`} />
+                    {activeStep === index && (
                       <motion.div
-                        initial={{ width: 0 }}
-                        animate={{ width: '100%' }}
-                        className="h-full bg-gradient-to-r from-primary-500 via-primary-400 to-yellow-400 shadow-lg shadow-primary-500/50"
+                        className="absolute inset-0 rounded-full border-2 md:border-4 border-yellow-400"
+                        animate={{ scale: [1, 1.3, 1], opacity: [1, 0, 1] }}
+                        transition={{ duration: 2, repeat: Infinity }}
                       />
                     )}
-                  </div>
-                )}
-              </div>
-            ))}
+                  </motion.button>
+                  
+                  {index < steps.length - 1 && (
+                    <div className="hidden md:block w-8 h-1 mx-2 bg-gray-800/50 backdrop-blur-sm rounded-full overflow-hidden">
+                      {activeStep > index && (
+                        <motion.div
+                          initial={{ width: 0 }}
+                          animate={{ width: '100%' }}
+                          className="h-full bg-gradient-to-r from-primary-500 via-primary-400 to-yellow-400 shadow-lg shadow-primary-500/50"
+                        />
+                      )}
+                    </div>
+                  )}
+                </div>
+              ))}
+            </div>
           </div>
 
           <motion.div
@@ -183,21 +186,21 @@ const ComoFunciona = () => {
                 {isPaused ? 'PAUSED' : 'LIVE'}
               </span>
             </div>
-            <div className="grid md:grid-cols-2 gap-8 items-center relative z-10">
+            <div className="grid md:grid-cols-2 gap-6 md:gap-8 items-center relative z-10">
               <div>
-                <div className="flex items-center gap-4 mb-6">
-                  <div className={`relative w-24 h-24 bg-gradient-to-br ${steps[activeStep].color} rounded-2xl flex items-center justify-center shadow-2xl shadow-primary-500/50 border-2 border-white/20`}>
+                <div className="flex items-center gap-3 md:gap-4 mb-4 md:mb-6">
+                  <div className={`relative w-16 h-16 md:w-20 md:h-20 bg-gradient-to-br ${steps[activeStep].color} rounded-xl md:rounded-2xl flex items-center justify-center shadow-2xl shadow-primary-500/50 border-2 border-white/20`}>
                     {(() => {
                       const StepIcon = steps[activeStep].icon
-                      return <StepIcon className="text-5xl text-white drop-shadow-[0_0_15px_rgba(255,255,255,0.8)]" />
+                      return <StepIcon className="text-2xl md:text-4xl text-white drop-shadow-[0_0_15px_rgba(255,255,255,0.8)]" />
                     })()}
-                    <div className="absolute -inset-1 bg-gradient-to-r from-primary-500 to-yellow-400 rounded-2xl blur opacity-30 group-hover:opacity-100 transition duration-1000"></div>
+                    <div className="absolute -inset-1 bg-gradient-to-r from-primary-500 to-yellow-400 rounded-xl md:rounded-2xl blur opacity-30 group-hover:opacity-100 transition duration-1000"></div>
                   </div>
                   <div>
                     <div className="text-xs font-bold text-yellow-400 mb-1 font-mono tracking-wider">
                       [ STEP {activeStep + 1}/4 ]
                     </div>
-                    <h3 className="text-3xl font-bold text-white">
+                    <h3 className="text-xl md:text-3xl font-bold text-white">
                       {steps[activeStep].title}
                     </h3>
                   </div>
@@ -207,7 +210,7 @@ const ComoFunciona = () => {
                   {steps[activeStep].subtitle}
                 </div>
 
-                <p className="text-gray-300 text-lg leading-relaxed mb-6">
+                <p className="text-gray-300 text-base md:text-lg leading-relaxed mb-4 md:mb-6">
                   {steps[activeStep].description}
                 </p>
 
@@ -229,7 +232,7 @@ const ComoFunciona = () => {
                 </div>
               </div>
 
-              <div className="relative h-64 md:h-96">
+              <div className="relative h-48 md:h-64 lg:h-96">
                 <motion.div
                   animate={{ 
                     rotate: [0, 360],
@@ -255,7 +258,7 @@ const ComoFunciona = () => {
                   >
                     {(() => {
                       const StepIcon = steps[activeStep].icon
-                      return <StepIcon className={`text-9xl bg-gradient-to-r ${steps[activeStep].color} bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(14,165,233,0.8)]`} />
+                      return <StepIcon className={`text-6xl md:text-8xl lg:text-9xl bg-gradient-to-r ${steps[activeStep].color} bg-clip-text text-transparent drop-shadow-[0_0_30px_rgba(14,165,233,0.8)]`} />
                     })()}
                     <div className="absolute inset-0 bg-gradient-to-r from-primary-500 to-yellow-400 blur-2xl opacity-50 animate-pulse"></div>
                   </motion.div>
@@ -263,14 +266,14 @@ const ComoFunciona = () => {
               </div>
             </div>
 
-            <div className="flex justify-between items-center mt-8 pt-8 border-t border-gray-700/50">
+            <div className="flex flex-col md:flex-row justify-between items-center gap-4 md:gap-0 mt-6 md:mt-8 pt-6 md:pt-8 border-t border-gray-700/50">
               <button
                 onClick={() => {
                   setActiveStep(Math.max(0, activeStep - 1));
                   setIsPaused(true);
                 }}
                 disabled={activeStep === 0}
-                className={`flex items-center gap-2 px-6 py-3 rounded-lg font-bold transition-all border ${
+                className={`flex items-center gap-2 px-4 md:px-6 py-2 md:py-3 rounded-lg font-bold transition-all border text-sm md:text-base ${
                   activeStep === 0 
                     ? 'bg-gray-800 text-gray-600 cursor-not-allowed border-gray-700' 
                     : 'bg-gradient-to-r from-primary-600 to-primary-700 text-white hover:shadow-lg hover:shadow-primary-500/50 border-primary-500'
@@ -279,14 +282,14 @@ const ComoFunciona = () => {
                 ← Anterior
               </button>
 
-              <div className="flex items-center gap-4">
+              <div className="flex items-center gap-3 md:gap-4">
                 <button
                   onClick={() => setIsPaused(!isPaused)}
-                  className="px-4 py-2 bg-gray-800/80 backdrop-blur-sm hover:bg-gray-700 rounded-lg font-bold text-sm transition-all text-gray-300 border border-gray-700 hover:border-primary-500"
+                  className="px-3 md:px-4 py-2 bg-gray-800/80 backdrop-blur-sm hover:bg-gray-700 rounded-lg font-bold text-xs md:text-sm transition-all text-gray-300 border border-gray-700 hover:border-primary-500"
                 >
                   {isPaused ? '▶ Play' : '⏸ Pause'}
                 </button>
-                <div className="text-sm font-semibold text-gray-400 font-mono">
+                <div className="text-xs md:text-sm font-semibold text-gray-400 font-mono">
                   {activeStep + 1}/{steps.length}
                 </div>
               </div>
@@ -297,7 +300,7 @@ const ComoFunciona = () => {
                   setIsPaused(true);
                 }}
                 disabled={activeStep === steps.length - 1}
-                className={`flex items-center gap-2 px-6 py-3 rounded-lg font-bold transition-all border ${
+                className={`flex items-center gap-2 px-4 md:px-6 py-2 md:py-3 rounded-lg font-bold transition-all border text-sm md:text-base ${
                   activeStep === steps.length - 1
                     ? 'bg-gray-800 text-gray-600 cursor-not-allowed border-gray-700' 
                     : 'bg-gradient-to-r from-yellow-400 to-yellow-500 text-gray-900 hover:shadow-lg hover:shadow-yellow-400/50 border-yellow-400'
