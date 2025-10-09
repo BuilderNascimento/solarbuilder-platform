@@ -1,0 +1,148 @@
+═══════════════════════════════════════════════════════════
+🎯 PROBLEMA IDENTIFICADO: VARIÁVEIS FIREBASE!
+═══════════════════════════════════════════════════════════
+
+✅ VOCÊ ACERTOU! O problema são as 6 variáveis Firebase
+❌ Sem elas, o Firebase não inicializa
+❌ Site não carrega = erro 404
+
+═══════════════════════════════════════════════════════════
+SOLUÇÃO IMEDIATA
+═══════════════════════════════════════════════════════════
+
+1. Acesse: https://vercel.com/dashboard
+2. Clique no projeto: NOVAERAENERGIA
+3. Vá em: Settings → Environment Variables
+4. Adicione as 6 variáveis abaixo
+5. Clique: "Redeploy" ou aguarde deploy automático
+
+═══════════════════════════════════════════════════════════
+AS 6 VARIÁVEIS FIREBASE (COPIE E COLE)
+═══════════════════════════════════════════════════════════
+
+VARIÁVEL 1:
+┌────────────────────────────────────────────────────────┐
+│ Name:  NEXT_PUBLIC_FIREBASE_API_KEY                   │
+│ Value: AIzaSyC24G4iYiTAkb_rusqZbhibSwuDpC71dqI        │
+└────────────────────────────────────────────────────────┘
+
+VARIÁVEL 2:
+┌────────────────────────────────────────────────────────┐
+│ Name:  NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN               │
+│ Value: energia-solar-2234c.firebaseapp.com            │
+└────────────────────────────────────────────────────────┘
+
+VARIÁVEL 3:
+┌────────────────────────────────────────────────────────┐
+│ Name:  NEXT_PUBLIC_FIREBASE_PROJECT_ID                │
+│ Value: energia-solar-2234c                            │
+└────────────────────────────────────────────────────────┘
+
+VARIÁVEL 4:
+┌────────────────────────────────────────────────────────┐
+│ Name:  NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET            │
+│ Value: energia-solar-2234c.firebasestorage.app        │
+└────────────────────────────────────────────────────────┘
+
+VARIÁVEL 5:
+┌────────────────────────────────────────────────────────┐
+│ Name:  NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID       │
+│ Value: 483337748223                                   │
+└────────────────────────────────────────────────────────┘
+
+VARIÁVEL 6:
+┌────────────────────────────────────────────────────────┐
+│ Name:  NEXT_PUBLIC_FIREBASE_APP_ID                    │
+│ Value: 1:483337748223:web:71e3efaa15b0cd0297d6ca      │
+└────────────────────────────────────────────────────────┘
+
+═══════════════════════════════════════════════════════════
+COMO ADICIONAR NA VERCEL
+═══════════════════════════════════════════════════════════
+
+Para cada variável:
+
+1. Clique em "Add New"
+2. Campo "Name": cole o nome (ex: NEXT_PUBLIC_FIREBASE_API_KEY)
+3. Campo "Value": cole o valor
+4. Clique "Save"
+5. Repita para as 6 variáveis
+
+═══════════════════════════════════════════════════════════
+CHECKLIST DAS 6 VARIÁVEIS
+═══════════════════════════════════════════════════════════
+
+Adicione TODAS:
+
+□ NEXT_PUBLIC_FIREBASE_API_KEY
+□ NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN
+□ NEXT_PUBLIC_FIREBASE_PROJECT_ID
+□ NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET
+□ NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID
+□ NEXT_PUBLIC_FIREBASE_APP_ID
+
+✅ Total: 6 variáveis
+
+═══════════════════════════════════════════════════════════
+APÓS ADICIONAR AS VARIÁVEIS
+═══════════════════════════════════════════════════════════
+
+1. ✅ Verifique se todas as 6 estão lá
+2. ✅ Aguarde 2-5 minutos (deploy automático)
+3. ✅ Ou clique em "Redeploy" manualmente
+4. ✅ Teste o site novamente
+
+═══════════════════════════════════════════════════════════
+POR QUE ESSAS VARIÁVEIS SÃO IMPORTANTES
+═══════════════════════════════════════════════════════════
+
+❌ SEM AS VARIÁVEIS:
+   → Firebase não inicializa
+   → Código quebra na linha do Firebase
+   → Site não carrega
+   → Resultado: erro 404
+
+✅ COM AS VARIÁVEIS:
+   → Firebase inicializa corretamente
+   → Site carrega normalmente
+   → Calculadora funciona
+   → Firebase salva leads
+
+═══════════════════════════════════════════════════════════
+TESTE APÓS CONFIGURAR
+═══════════════════════════════════════════════════════════
+
+Quando o deploy terminar:
+
+1. ✅ Abra o site
+2. ✅ Deve carregar normalmente
+3. ✅ Teste a calculadora
+4. ✅ Faça uma simulação
+5. ✅ Verifique se salvou no Firebase
+
+═══════════════════════════════════════════════════════════
+SE AINDA DER ERRO 404
+═══════════════════════════════════════════════════════════
+
+Se após adicionar as variáveis ainda der erro:
+
+1. ✅ Verifique se não tem espaços extras nos valores
+2. ✅ Verifique se copiou os nomes corretos
+3. ✅ Faça um redeploy manual
+4. ✅ Aguarde mais alguns minutos
+
+═══════════════════════════════════════════════════════════
+PRÓXIMO PASSO
+═══════════════════════════════════════════════════════════
+
+👉 ADICIONE AS 6 VARIÁVEIS NA VERCEL AGORA!
+
+1. Vercel → Settings → Environment Variables
+2. Adicione as 6 variáveis acima
+3. Aguarde o deploy
+4. Teste o site
+
+Me avise quando terminar! 🚀
+
+═══════════════════════════════════════════════════════════
+

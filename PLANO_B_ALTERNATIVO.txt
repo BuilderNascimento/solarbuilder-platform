@@ -1,0 +1,156 @@
+═══════════════════════════════════════════════════════════
+🚨 PLANO B - SOLUÇÃO ALTERNATIVA
+═══════════════════════════════════════════════════════════
+
+❌ 3 tentativas na Vercel = erro 404 persistente
+✅ Build local funciona perfeitamente
+🔧 Vamos usar abordagem diferente
+
+═══════════════════════════════════════════════════════════
+DIAGNÓSTICO: PROBLEMA NA VERCEL
+═══════════════════════════════════════════════════════════
+
+O erro 404 persistente indica:
+
+1. ❌ Vercel não consegue buildar o projeto
+2. ❌ Configuração incompatível
+3. ❌ Problema com Next.js 14 + Vercel
+4. ❌ Variáveis de ambiente não funcionam
+
+═══════════════════════════════════════════════════════════
+SOLUÇÃO 1: NETLIFY (MAIS SIMPLES)
+═══════════════════════════════════════════════════════════
+
+Vamos tentar Netlify que é mais compatível:
+
+1. Acesse: https://netlify.com
+2. Sign up com GitHub
+3. "New site from Git"
+4. Escolha: NOVAERAENERGIA
+5. Build settings:
+   - Build command: npm run build
+   - Publish directory: .next
+6. Deploy!
+
+═══════════════════════════════════════════════════════════
+SOLUÇÃO 2: RENDER (ALTERNATIVA)
+═══════════════════════════════════════════════════════════
+
+1. Acesse: https://render.com
+2. Sign up com GitHub
+3. "New Web Service"
+4. Connect: NOVAERAENERGIA
+5. Settings:
+   - Build Command: npm run build
+   - Start Command: npm start
+6. Deploy!
+
+═══════════════════════════════════════════════════════════
+SOLUÇÃO 3: NOVO PROJETO VERCEL (ÚLTIMA TENTATIVA)
+═══════════════════════════════════════════════════════════
+
+Se quiser insistir na Vercel:
+
+1. DELETE o projeto atual na Vercel
+2. Crie um NOVO projeto
+3. Importe do GitHub
+4. Configure as variáveis
+5. Deploy
+
+═══════════════════════════════════════════════════════════
+SOLUÇÃO 4: DEPLOY MANUAL VIA FTP
+═══════════════════════════════════════════════════════════
+
+1. Build local: npm run build
+2. Pasta .next contém o site
+3. Upload via FTP para seu servidor
+
+═══════════════════════════════════════════════════════════
+RECOMENDAÇÃO: NETLIFY
+═══════════════════════════════════════════════════════════
+
+✅ Netlify é mais simples
+✅ Melhor suporte a Next.js
+✅ Deploy mais rápido
+✅ Menos problemas de configuração
+
+═══════════════════════════════════════════════════════════
+PASSOS PARA NETLIFY
+═══════════════════════════════════════════════════════════
+
+1. Acesse: https://netlify.com
+2. "Sign up" → "GitHub"
+3. "New site from Git"
+4. Escolha: NOVAERAENERGIA
+5. Build settings:
+   ┌─────────────────────────────────────────────────────┐
+   │ Build command: npm run build                        │
+   │ Publish directory: .next                            │
+   └─────────────────────────────────────────────────────┘
+6. "Deploy site"
+7. Aguarde 2-3 minutos
+
+═══════════════════════════════════════════════════════════
+VARIÁVEIS NO NETLIFY
+═══════════════════════════════════════════════════════════
+
+No Netlify: Site settings → Environment variables
+
+Adicione as 6 variáveis Firebase:
+
+1. NEXT_PUBLIC_FIREBASE_API_KEY = AIzaSyC24G4iYiTAkb_rusqZbhibSwuDpC71dqI
+2. NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN = energia-solar-2234c.firebaseapp.com
+3. NEXT_PUBLIC_FIREBASE_PROJECT_ID = energia-solar-2234c
+4. NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET = energia-solar-2234c.firebasestorage.app
+5. NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID = 483337748223
+6. NEXT_PUBLIC_FIREBASE_APP_ID = 1:483337748223:web:71e3efaa15b0cd0297d6ca
+
+═══════════════════════════════════════════════════════════
+VANTAGENS DO NETLIFY
+═══════════════════════════════════════════════════════════
+
+✅ Interface mais simples
+✅ Deploy automático
+✅ Melhor suporte Next.js
+✅ SSL automático
+✅ CDN global
+✅ Formulários nativos
+✅ Menos configuração
+
+═══════════════════════════════════════════════════════════
+TESTE RÁPIDO NETLIFY
+═══════════════════════════════════════════════════════════
+
+1. Acesse: https://netlify.com
+2. "Sign up" com GitHub
+3. "New site from Git"
+4. Escolha: NOVAERAENERGIA
+5. Deploy!
+
+Deve funcionar em 2-3 minutos! ⚡
+
+═══════════════════════════════════════════════════════════
+SE NETLIFY FUNCIONAR
+═══════════════════════════════════════════════════════════
+
+1. Configure as variáveis Firebase
+2. Teste a calculadora
+3. Teste o dashboard
+4. Autorize domínio no Firebase
+
+═══════════════════════════════════════════════════════════
+PRÓXIMO PASSO
+═══════════════════════════════════════════════════════════
+
+👉 TENTE NETLIFY AGORA:
+
+1. https://netlify.com
+2. Sign up com GitHub
+3. New site from Git
+4. NOVAERAENERGIA
+5. Deploy!
+
+Me avise se funcionou! 🚀
+
+═══════════════════════════════════════════════════════════
+
