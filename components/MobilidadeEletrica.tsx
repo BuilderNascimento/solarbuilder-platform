@@ -2,7 +2,7 @@
 
 import React from 'react'
 import { motion } from 'framer-motion'
-import { FaBolt, FaRoad, FaWeight, FaDollarSign, FaLeaf } from 'react-icons/fa'
+import { FaBolt, FaRoad, FaDollarSign, FaLeaf } from 'react-icons/fa'
 
 const MobilidadeEletrica = () => {
   const produtos = [
@@ -138,17 +138,6 @@ const MobilidadeEletrica = () => {
                       </span>
                       <span className="font-bold text-yellow-400">{produto.velocidade}</span>
                     </div>
-                    {produto.peso && (
-                      <div className="flex items-center justify-between p-2 bg-gray-900/50 backdrop-blur-sm rounded-lg border border-gray-700/50 hover:border-green-500/50 transition-all">
-                        <span className="flex items-center text-gray-300 text-sm">
-                          <div className="w-8 h-8 bg-gradient-to-br from-gray-600 to-gray-700 rounded-lg flex items-center justify-center mr-2 shadow-lg">
-                            <FaWeight className="text-white text-xs" />
-                          </div>
-                          Peso
-                        </span>
-                        <span className="font-bold text-gray-300">{produto.peso}</span>
-                      </div>
-                    )}
                     {produto.caracteristica && (
                       <div className="text-sm text-center bg-green-500/10 text-green-400 py-2 rounded-lg font-semibold border border-green-500/30">
                         ✨ {produto.caracteristica}
