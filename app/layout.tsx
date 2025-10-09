@@ -5,6 +5,7 @@ import Header from '@/components/Header'
 import Footer from '@/components/Footer'
 import WhatsAppButton from '@/components/WhatsAppButton'
 import Analytics from '@/components/Analytics'
+import Chatbot from '@/components/chatbot/Chatbot'
 
 const inter = Inter({ subsets: ['latin'] })
 
@@ -36,6 +37,7 @@ export default function RootLayout({
         </main>
         <Footer />
         <WhatsAppButton />
+        <Chatbot />
       </body>
     </html>
   )

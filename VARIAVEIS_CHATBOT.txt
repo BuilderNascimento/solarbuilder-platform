@@ -1,0 +1,41 @@
+🔑 CONFIGURAÇÃO DO CHATBOT - VARIÁVEIS DE AMBIENTE
+
+📋 ADICIONE ESTA VARIÁVEL NO .env.local:
+
+NEXT_PUBLIC_OPENAI_API_KEY=sua_chave_openai_aqui
+
+🔗 COMO OBTER A CHAVE:
+
+1. Acesse: https://platform.openai.com/
+2. Faça login ou crie uma conta
+3. Vá em "API Keys"
+4. Clique em "Create new secret key"
+5. Copie a chave gerada
+6. Cole no arquivo .env.local
+
+⚠️ IMPORTANTE:
+- A chave deve começar com "sk-"
+- Mantenha a chave segura
+- Não compartilhe publicamente
+
+💰 CUSTOS ESTIMADOS:
+- GPT-3.5-turbo: ~$5-20/mês para site médio
+- GPT-4: ~$50-200/mês para site médio
+
+🚀 FUNCIONALIDADES IMPLEMENTADAS:
+✅ Chat inteligente com GPT-3.5-turbo
+✅ Calculadora integrada no chat
+✅ Captura automática de leads
+✅ Redirecionamento para WhatsApp
+✅ Design moderno e responsivo
+✅ Auto-abertura após 10 segundos
+✅ Sugestões rápidas
+✅ Histórico de conversas
+✅ Integração com Firebase
+
+📱 TESTE:
+1. Acesse o site
+2. Aguarde 10 segundos
+3. Chat abre automaticamente
+4. Teste as funcionalidades
+5. Verifique se salva leads no Firebase
