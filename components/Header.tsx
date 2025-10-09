@@ -42,32 +42,16 @@ const Header = () => {
         <div className="flex items-center justify-between h-28">
           {/* Logo */}
           <Link href="/" className="flex items-center group">
-            <div className="relative">
-              {/* Elementos gráficos */}
-              <div className="absolute -top-2 left-0 w-16 h-0.5 bg-gradient-to-r from-yellow-400 to-transparent"></div>
-              <div className="absolute -top-1 right-8 w-0.5 h-3 bg-yellow-400"></div>
-              
-              {/* Círculo com cruz */}
-              <div className="absolute -bottom-1 left-8 w-3 h-3 border border-yellow-400 rounded-full flex items-center justify-center">
-                <div className="w-1.5 h-0.5 bg-yellow-400"></div>
-                <div className="absolute w-0.5 h-1.5 bg-yellow-400"></div>
-              </div>
-              <div className="absolute -bottom-1 left-12 w-8 h-0.5 bg-gradient-to-r from-yellow-400 to-transparent"></div>
-              
-              {/* Linha principal */}
-              <div className="absolute -bottom-2 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-yellow-400 to-transparent"></div>
-              
+            <div className="text-center">
               {/* Texto principal */}
-              <div className="relative z-10">
-                <div className="text-3xl font-bold text-primary-700 tracking-tight leading-tight">
-                  <div>NOVA</div>
-                  <div>ERA</div>
-                </div>
-                
-                {/* Tagline */}
-                <div className="text-xs text-gray-600 font-medium tracking-wide mt-1">
-                  ENERGIA SOLAR - PROJETOS
-                </div>
+              <div className="text-3xl font-bold text-primary-700 tracking-tight leading-tight">
+                <div>NOVA</div>
+                <div>ERA</div>
+              </div>
+              
+              {/* Tagline */}
+              <div className="text-xs text-gray-600 font-medium tracking-wide mt-1">
+                ENERGIA SOLAR - PROJETOS
               </div>
             </div>
           </Link>
