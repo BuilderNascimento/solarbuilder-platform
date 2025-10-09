@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from 'react'
 import Link from 'next/link'
+import Image from 'next/image'
 import { FaBars, FaTimes, FaSolarPanel, FaBolt } from 'react-icons/fa'
 
 const Header = () => {
@@ -40,15 +41,15 @@ const Header = () => {
       <nav className="container-custom">
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
-          <Link href="/" className="flex items-center space-x-2 group">
-            <div className="relative">
-              <FaSolarPanel className="text-4xl text-primary-600 group-hover:text-yellow-400 transition-colors duration-300" />
-              <FaBolt className="absolute -bottom-1 -right-1 text-yellow-400 text-xl" />
-            </div>
-            <div>
-              <h1 className="text-2xl font-bold text-primary-700">Nova Era</h1>
-              <p className="text-xs text-gray-600">Energia Solar</p>
-            </div>
+          <Link href="/" className="flex items-center group">
+            <Image 
+              src="/logo.png" 
+              alt="Nova Era Energia Solar" 
+              width={180} 
+              height={60}
+              className="h-12 w-auto object-contain transition-transform duration-300 group-hover:scale-105"
+              priority
+            />
           </Link>
 
           {/* Desktop Menu */}

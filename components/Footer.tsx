@@ -1,6 +1,7 @@
 'use client'
 
 import Link from 'next/link'
+import Image from 'next/image'
 import { FaSolarPanel, FaFacebook, FaInstagram, FaLinkedin, FaWhatsapp, FaEnvelope, FaPhone, FaMapMarkerAlt } from 'react-icons/fa'
 
 const Footer = () => {
@@ -38,15 +39,14 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8 mb-12">
           {/* Coluna 1 - Sobre */}
           <div>
-            <div className="flex items-center space-x-3 mb-6 group">
-              <div className="relative">
-                <div className="absolute inset-0 bg-yellow-400 rounded-lg blur-lg opacity-50 group-hover:opacity-75 transition-opacity"></div>
-                <FaSolarPanel className="relative text-5xl text-yellow-400" />
-              </div>
-              <div>
-                <h3 className="text-2xl font-bold bg-gradient-to-r from-white to-primary-100 bg-clip-text text-transparent">Nova Era</h3>
-                <p className="text-sm text-yellow-400 font-semibold">Energia Solar</p>
-              </div>
+            <div className="mb-6 group">
+              <Image 
+                src="/logo.png" 
+                alt="Nova Era Energia Solar" 
+                width={180} 
+                height={60}
+                className="h-16 w-auto object-contain brightness-0 invert transition-transform duration-300 group-hover:scale-105"
+              />
             </div>
             <p className="text-gray-300 leading-relaxed mb-6">
               Transformando energia solar em <span className="text-white font-semibold">economia real</span> para residências e empresas em Garça e região.
