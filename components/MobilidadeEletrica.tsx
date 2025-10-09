@@ -7,41 +7,33 @@ import { FaBolt, FaRoad, FaWeight, FaDollarSign, FaLeaf } from 'react-icons/fa'
 const MobilidadeEletrica = () => {
   const produtos = [
     {
-      nome: 'Patinete Elétrico WX-01',
-      preco: 1299,
-      autonomia: '25km',
-      velocidade: '25km/h',
-      peso: '12kg',
-      imagem: '/projetos/patinete-wx01.png',
-    },
-    {
-      nome: 'Bike Elétrica WX-03',
+      nome: 'Moto Elétrica WX-03',
       preco: 2499,
       autonomia: '50km',
       velocidade: '35km/h',
       caracteristica: 'Bateria removível',
-      imagem: '/projetos/bike-wx03.png',
+      imagem: '/projetos/wx03.png',
     },
     {
-      nome: 'Scooter WX-05',
+      nome: 'Moto Elétrica WX-05',
       preco: 3299,
       autonomia: '60km',
       velocidade: '45km/h',
       caracteristica: 'Duplo assento',
-      imagem: '/projetos/scooter-wx05.png',
+      imagem: '/projetos/wx05.png',
     },
     {
-      nome: 'Scooter WX-10',
+      nome: 'Moto Elétrica WX-11',
       preco: 4999,
       autonomia: '80km',
       velocidade: '60km/h',
       caracteristica: 'Sistema GPS',
-      imagem: '/projetos/scooter-wx10.png',
+      imagem: '/projetos/wx11.png',
     },
   ]
 
   const handleWhatsApp = (produto: any) => {
-    const message = `🛴 Olá! Tenho interesse no ${produto.nome} - R$ ${produto.preco.toLocaleString('pt-BR')}`
+    const message = `🏍️ Olá! Tenho interesse no ${produto.nome} - R$ ${produto.preco.toLocaleString('pt-BR')}`
     const whatsappNumber = '5514998205972'
     const url = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`
     window.open(url, '_blank')

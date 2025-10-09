@@ -32,7 +32,7 @@ const Projetos = () => {
     },
     {
       nome: 'Manos Distribuidora',
-      local: 'Garça',
+      local: 'Andirá',
       tipo: 'Comercial',
       economiaAnual: 30000,
       potencia: 25.65,
