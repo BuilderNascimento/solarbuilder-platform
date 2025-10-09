@@ -2,7 +2,7 @@
 
 import React, { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
-import { FaRobot, FaTimes, FaComment, FaMessage } from 'react-icons/fa'
+import { FaRobot, FaTimes, FaComment, FaComments } from 'react-icons/fa'
 import ChatWindow from './ChatWindow'
 
 const Chatbot: React.FC = () => {
@@ -128,7 +128,7 @@ const Chatbot: React.FC = () => {
               className="bg-white border border-gray-200 rounded-full px-4 py-3 shadow-lg hover:shadow-xl transition-all duration-300 flex items-center gap-3 group"
             >
               <div className="w-8 h-8 bg-gradient-to-r from-primary-500 to-primary-600 rounded-full flex items-center justify-center">
-                <FaMessage className="text-white text-sm" />
+                <FaComments className="text-white text-sm" />
               </div>
               <span className="text-sm font-medium text-gray-700 group-hover:text-primary-600">
                 Chat ativo
