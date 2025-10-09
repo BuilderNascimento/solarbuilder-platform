@@ -43,9 +43,9 @@ const Footer = () => {
               <Image 
                 src="/logo.png" 
                 alt="Nova Era Energia Solar" 
-                width={180} 
-                height={60}
-                className="h-16 w-auto object-contain brightness-0 invert transition-transform duration-300 group-hover:scale-105"
+                width={220} 
+                height={80}
+                className="h-20 w-auto object-contain brightness-0 invert transition-transform duration-300 group-hover:scale-105"
               />
             </div>
             <p className="text-gray-300 leading-relaxed mb-6">
