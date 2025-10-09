@@ -19,18 +19,18 @@ const Chatbot: React.FC = () => {
     }
   }, [])
 
-  // Auto-abrir após 10 segundos se não interagiu
-  useEffect(() => {
-    if (!hasInteracted) {
-      const timer = setTimeout(() => {
-        setIsOpen(true)
-        setHasInteracted(true)
-        localStorage.setItem('chatbot-interacted', 'true')
-      }, 10000) // 10 segundos
+  // Auto-abrir desativado - apenas quando o usuário clicar
+  // useEffect(() => {
+  //   if (!hasInteracted) {
+  //     const timer = setTimeout(() => {
+  //       setIsOpen(true)
+  //       setHasInteracted(true)
+  //       localStorage.setItem('chatbot-interacted', 'true')
+  //     }, 10000) // 10 segundos
 
-      return () => clearTimeout(timer)
-    }
-  }, [hasInteracted])
+  //     return () => clearTimeout(timer)
+  //   }
+  // }, [hasInteracted])
 
   const handleToggleChat = () => {
     setIsOpen(!isOpen)

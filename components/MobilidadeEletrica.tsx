@@ -8,7 +8,9 @@ const MobilidadeEletrica = () => {
   const produtos = [
     {
       nome: 'Moto Elétrica WX-03',
-      preco: 2499,
+      preco: 6399,
+      parcelas: '12x sem juros',
+      condicaoEspecial: 'Condição especial à vista',
       autonomia: '50km',
       velocidade: '35km/h',
       caracteristica: 'Bateria removível',
@@ -16,7 +18,9 @@ const MobilidadeEletrica = () => {
     },
     {
       nome: 'Moto Elétrica WX-05',
-      preco: 3299,
+      preco: 12990,
+      parcelas: '12x sem juros',
+      condicaoEspecial: 'Condição especial à vista',
       autonomia: '60km',
       velocidade: '45km/h',
       caracteristica: 'Duplo assento',
@@ -24,7 +28,9 @@ const MobilidadeEletrica = () => {
     },
     {
       nome: 'Moto Elétrica WX-11',
-      preco: 4999,
+      preco: 12490,
+      parcelas: '12x sem juros',
+      condicaoEspecial: 'Condição especial à vista',
       autonomia: '80km',
       velocidade: '60km/h',
       caracteristica: 'Sistema GPS',
@@ -77,7 +83,7 @@ const MobilidadeEletrica = () => {
         </motion.div>
 
         {/* Grid de Produtos */}
-        <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
           {produtos.map((produto, index) => (
             <motion.div
               key={index}
@@ -151,7 +157,19 @@ const MobilidadeEletrica = () => {
                     <div className="text-3xl font-bold bg-gradient-to-r from-green-400 to-green-200 bg-clip-text text-transparent">
                       R$ {produto.preco.toLocaleString('pt-BR')}
                     </div>
-                    <div className="text-xs text-gray-400 mt-1">ou 12x sem juros</div>
+                    {produto.parcelas && (
+                      <div className="text-sm text-green-400 font-semibold mt-2">
+                        💳 {produto.parcelas} no cartão
+                        <div className="text-xs text-gray-400">
+                          12x de R$ {(produto.preco / 12).toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
+                        </div>
+                      </div>
+                    )}
+                    {produto.condicaoEspecial && (
+                      <div className="text-xs text-yellow-400 mt-2 font-semibold bg-yellow-400/10 py-1 px-3 rounded-lg inline-block">
+                        ⚡ {produto.condicaoEspecial}
+                      </div>
+                    )}
                   </div>
 
                   {/* Botão */}
