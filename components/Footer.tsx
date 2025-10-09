@@ -40,13 +40,34 @@ const Footer = () => {
           {/* Coluna 1 - Sobre */}
           <div>
             <div className="mb-6 group">
-              <Image 
-                src="/logo.png" 
-                alt="Nova Era Energia Solar" 
-                width={340} 
-                height={112}
-                className="h-28 w-auto object-contain brightness-0 invert transition-transform duration-300 group-hover:scale-105"
-              />
+              <div className="relative">
+                {/* Elementos gráficos */}
+                <div className="absolute -top-2 left-0 w-16 h-0.5 bg-gradient-to-r from-yellow-400 to-transparent"></div>
+                <div className="absolute -top-1 right-8 w-0.5 h-3 bg-yellow-400"></div>
+                
+                {/* Círculo com cruz */}
+                <div className="absolute -bottom-1 left-8 w-3 h-3 border border-yellow-400 rounded-full flex items-center justify-center">
+                  <div className="w-1.5 h-0.5 bg-yellow-400"></div>
+                  <div className="absolute w-0.5 h-1.5 bg-yellow-400"></div>
+                </div>
+                <div className="absolute -bottom-1 left-12 w-8 h-0.5 bg-gradient-to-r from-yellow-400 to-transparent"></div>
+                
+                {/* Linha principal */}
+                <div className="absolute -bottom-2 left-0 right-0 h-0.5 bg-gradient-to-r from-transparent via-yellow-400 to-transparent"></div>
+                
+                {/* Texto principal */}
+                <div className="relative z-10">
+                  <div className="text-4xl font-bold text-white tracking-tight leading-tight">
+                    <div>NOVA</div>
+                    <div>ERA</div>
+                  </div>
+                  
+                  {/* Tagline */}
+                  <div className="text-sm text-yellow-400 font-medium tracking-wide mt-1">
+                    ENERGIA SOLAR - PROJETOS
+                  </div>
+                </div>
+              </div>
             </div>
             <p className="text-gray-300 leading-relaxed mb-6">
               Transformando energia solar em <span className="text-white font-semibold">economia real</span> para residências e empresas em Garça e região.
