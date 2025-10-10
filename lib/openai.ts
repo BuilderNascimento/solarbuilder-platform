@@ -2,7 +2,7 @@ import OpenAI from 'openai'
 
 // Configuração do OpenAI
 const openai = new OpenAI({
-  apiKey: process.env.NEXT_PUBLIC_OPENAI_API_KEY,
+  apiKey: process.env.NEXT_PUBLIC_OPENAI_API_KEY || 'dummy-key',
   dangerouslyAllowBrowser: true // Para uso no cliente
 })
 
@@ -14,6 +14,10 @@ export const sendMessageToGPT = async (
   conversationHistory: Array<{ role: 'user' | 'assistant' | 'system'; content: string }>
 ): Promise<string> => {
   try {
+    // Verificar se a API key está disponível
+    if (!process.env.NEXT_PUBLIC_OPENAI_API_KEY || process.env.NEXT_PUBLIC_OPENAI_API_KEY === 'dummy-key') {
+      return 'Chatbot temporariamente indisponível. Você pode nos contatar diretamente no WhatsApp: (14) 9 9820-5972'
+    }
     const systemPrompt = `Você é um assistente especializado em energia solar da empresa Nova Era Energia Solar. 
 
 INFORMAÇÕES SOBRE A EMPRESA:

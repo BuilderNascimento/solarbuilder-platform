@@ -9,39 +9,29 @@ export default function LPMobilidade() {
 
   const produtos = [
     {
-      nome: 'Patinete Elétrico WX-01',
-      preco: 1299,
-      parcela: 108,
-      autonomia: '25km',
-      velocidade: '25km/h',
-      destaque: 'Mais Vendido',
-      cor: 'yellow',
-      imagem: '🛴',
-    },
-    {
-      nome: 'Bike Elétrica WX-03',
-      preco: 2499,
-      parcela: 208,
+      nome: 'Moto Elétrica WX-03',
+      preco: 6399,
+      parcela: 533,
       autonomia: '50km',
       velocidade: '35km/h',
-      destaque: 'Melhor Custo-Benefício',
+      destaque: 'Mais Vendido',
       cor: 'green',
-      imagem: '🚲',
+      imagem: '🏍️',
     },
     {
-      nome: 'Scooter WX-05',
-      preco: 3299,
-      parcela: 275,
+      nome: 'Moto Elétrica WX-05',
+      preco: 12990,
+      parcela: 1083,
       autonomia: '60km',
       velocidade: '45km/h',
-      destaque: 'Premium',
+      destaque: 'Melhor Custo-Benefício',
       cor: 'blue',
-      imagem: '🛵',
+      imagem: '🏍️',
     },
     {
-      nome: 'Scooter WX-10',
-      preco: 4999,
-      parcela: 416,
+      nome: 'Moto Elétrica WX-11',
+      preco: 12490,
+      parcela: 1041,
       autonomia: '80km',
       velocidade: '60km/h',
       destaque: 'Top de Linha',
@@ -51,10 +41,10 @@ export default function LPMobilidade() {
   ]
 
   const handleWhatsApp = (produto: any) => {
-    const message = `🛴 *INTERESSE EM MOBILIDADE ELÉTRICA*\n\n` +
+    const message = `🏍️ *INTERESSE EM MOBILIDADE ELÉTRICA*\n\n` +
       `Produto: ${produto.nome}\n` +
       `Preço: R$ ${produto.preco.toLocaleString('pt-BR')}\n` +
-      `Parcela: 12x R$ ${produto.parcela}\n\n` +
+      `Parcela: 12x R$ ${produto.parcela.toLocaleString('pt-BR')}\n\n` +
       `Gostaria de mais informações!`
 
     const whatsappNumber = '5514998205972'
@@ -73,7 +63,7 @@ export default function LPMobilidade() {
     <div className="min-h-screen bg-white">
       {/* Barra de Urgência */}
       <div className="bg-green-500 text-white py-3 px-4 text-center font-bold text-xs sm:text-sm md:text-base shadow-lg">
-        ⚡ FRETE GRÁTIS + 12x SEM JUROS! 🎁
+        ⚡ 12x SEM JUROS + CONDIÇÃO ESPECIAL À VISTA! 🎁
       </div>
 
       {/* Hero Section */}
@@ -104,7 +94,7 @@ export default function LPMobilidade() {
             </p>
 
             <ul className="inline-block text-left space-y-3 mb-8">
-              {['Frete GRÁTIS para todo Brasil', 'Parcele em até 12x sem juros', 'Garantia de 1 ano', 'Entrega rápida'].map((item, i) => (
+              {['Parcele em até 12x sem juros', 'Condição especial à vista', 'Garantia de 1 ano', 'Entrega rápida'].map((item, i) => (
                 <li key={i} className="flex items-center text-lg">
                   <FaCheck className="text-green-400 mr-3 flex-shrink-0" />
                   {item}
@@ -131,7 +121,7 @@ export default function LPMobilidade() {
             Escolha Seu Veículo Elétrico
           </h2>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {produtos.map((produto, index) => (
               <motion.div
                 key={index}
@@ -170,7 +160,7 @@ export default function LPMobilidade() {
                   <div className="mb-6 text-center">
                     <div className="text-sm text-gray-600 mb-1">12x de</div>
                     <div className="text-3xl font-bold text-green-600 mb-1">
-                      R$ {produto.parcela}
+                      R$ {produto.parcela.toLocaleString('pt-BR', { minimumFractionDigits: 2, maximumFractionDigits: 2 })}
                     </div>
                     <div className="text-sm text-gray-600">
                       ou R$ {produto.preco.toLocaleString('pt-BR')} à vista
@@ -199,7 +189,7 @@ export default function LPMobilidade() {
             Por Que Escolher Mobilidade Elétrica?
           </h2>
 
-          <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
             {beneficios.map((item, index) => (
               <div key={index} className="bg-gray-50 rounded-xl shadow-lg p-6 text-center hover:shadow-xl transition-shadow">
                 <div className="w-16 h-16 bg-gradient-to-r from-green-500 to-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
@@ -284,10 +274,10 @@ export default function LPMobilidade() {
       <section className="py-16 bg-gradient-to-r from-green-500 to-green-600 text-white">
         <div className="container mx-auto px-4 md:px-8 max-w-4xl text-center">
           <h2 className="text-3xl md:text-5xl font-bold mb-6">
-            Aproveite o Frete Grátis!
+            Aproveite as Condições Especiais!
           </h2>
           <p className="text-xl md:text-2xl mb-8">
-            Parcele em até 12x sem juros e receba em casa
+            Parcele em até 12x sem juros ou condição especial à vista
           </p>
           <a
             href="https://wa.me/5514998205972?text=Quero%20comprar%20um%20veículo%20elétrico"
@@ -304,7 +294,7 @@ export default function LPMobilidade() {
       {/* Footer */}
       <footer className="bg-gray-900 text-white py-8">
         <div className="container mx-auto px-4 text-center">
-          <p className="mb-2">© 2024 Nova Era Mobilidade Elétrica</p>
+          <p className="mb-2">© 2025 Nova Era Mobilidade Elétrica</p>
           <p className="text-sm text-gray-400">
             (14) 9 9820-5972 | novaera.solar.projetos@gmail.com
           </p>
