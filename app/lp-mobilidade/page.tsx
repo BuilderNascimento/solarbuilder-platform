@@ -2,6 +2,7 @@
 
 import { useState } from 'react'
 import { motion } from 'framer-motion'
+import Image from 'next/image'
 import { FaBolt, FaWhatsapp, FaCheck, FaLeaf, FaMoneyBillWave, FaRoad, FaStar, FaClock } from 'react-icons/fa'
 
 export default function LPMobilidade() {
@@ -16,7 +17,7 @@ export default function LPMobilidade() {
       velocidade: '35km/h',
       destaque: 'Mais Vendido',
       cor: 'green',
-      imagem: '🏍️',
+      imagem: '/projetos/wx03.png',
     },
     {
       nome: 'Moto Elétrica WX-05',
@@ -26,7 +27,7 @@ export default function LPMobilidade() {
       velocidade: '45km/h',
       destaque: 'Melhor Custo-Benefício',
       cor: 'blue',
-      imagem: '🏍️',
+      imagem: '/projetos/wx05.png',
     },
     {
       nome: 'Moto Elétrica WX-11',
@@ -36,7 +37,7 @@ export default function LPMobilidade() {
       velocidade: '60km/h',
       destaque: 'Top de Linha',
       cor: 'purple',
-      imagem: '🏍️',
+      imagem: '/projetos/wx11.png',
     },
   ]
 
@@ -138,7 +139,15 @@ export default function LPMobilidade() {
 
                 {/* Conteúdo */}
                 <div className="p-6">
-                  <div className="text-6xl text-center mb-4">{produto.imagem}</div>
+                  <div className="flex justify-center mb-4">
+                    <Image 
+                      src={produto.imagem} 
+                      alt={produto.nome} 
+                      width={120} 
+                      height={120}
+                      className="w-24 h-24 object-contain"
+                    />
+                  </div>
                   
                   <h3 className="text-xl font-bold text-gray-900 mb-4 text-center min-h-[3rem]">
                     {produto.nome}
