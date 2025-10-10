@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { motion } from 'framer-motion'
 import { FaSolarPanel, FaWhatsapp, FaCheck, FaBolt, FaMoneyBillWave, FaShieldAlt, FaClock, FaChartLine, FaStar } from 'react-icons/fa'
-import { saveLead, formatLeadData } from '@/lib/firebaseService'
+import { saveLead } from '@/lib/firebaseService'
 
 export default function LPEnergiaSolar() {
   const [formData, setFormData] = useState({
@@ -29,15 +29,20 @@ export default function LPEnergiaSolar() {
     
     try {
       // Salvar no Firebase primeiro
-      const leadData = formatLeadData({
-        nome: formData.nome,
-        email: formData.email,
-        telefone: formData.telefone,
+      const leadData = {
         contaLuz: formData.contaLuz,
-        cidade: formData.cidade,
+        localizacao: formData.cidade,
         tipo: formData.tipo,
-        origem: 'Landing Page Energia Solar'
-      })
+        nome: formData.nome,
+        whatsapp: formData.telefone,
+        email: formData.email,
+        economyPerMonth: 0, // LP não tem cálculo
+        economyPerYear: 0,
+        investmentReturn: 0,
+        co2Reduction: 0,
+        treesEquivalent: 0,
+        source: 'Landing Page Energia Solar'
+      }
       
       await saveLead(leadData)
       
