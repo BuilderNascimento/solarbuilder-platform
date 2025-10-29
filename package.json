@@ -1,7 +1,8 @@
 {
-  "name": "nova-era-energia-solar",
+  "name": "solarbuilder-platform",
   "version": "1.0.0",
   "private": true,
+  "description": "Plataforma no-code para empresas de energia solar - Builders Month 2024",
   "scripts": {
     "dev": "next dev",
     "build": "next build",

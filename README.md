@@ -1,115 +1,62 @@
-# 🌞 Nova Era - Energia Solar e Mobilidade Elétrica
+# SolarBuilder Platform
 
-Projeto completo de site institucional e landing pages para a empresa Nova Era, especializada em energia solar fotovoltaica e mobilidade elétrica.
+## 🚀 Plataforma No-Code para Empresas de Energia Solar
 
-## 🚀 Tecnologias
-
-- **Next.js 14** - Framework React de última geração
-- **TypeScript** - Tipagem estática para maior segurança
-- **Tailwind CSS** - Framework CSS utilitário
-- **Framer Motion** - Animações suaves e profissionais
-- **React Hook Form** - Gerenciamento de formulários
-- **React Icons** - Biblioteca de ícones
+**SolarBuilder** é uma plataforma completa que permite qualquer empresa de energia solar criar sites profissionais, calculadoras interativas e landing pages otimizadas para conversão em poucos minutos, sem programação.
 
 ## ✨ Funcionalidades
 
-### Site Principal
-- ✅ Hero Section animado
-- ✅ Simulador Solar interativo (3 etapas)
-- ✅ Seção "Como Funciona" com animações
-- ✅ Galeria de Projetos
-- ✅ Contadores animados
-- ✅ Formulários de contato
-- ✅ Integração WhatsApp
-- ✅ Seção de Mobilidade Elétrica
-- ✅ Depoimentos de clientes
-- ✅ Centro Educacional
-- ✅ Sobre a empresa
-- ✅ Footer completo
-- ✅ Menu mobile responsivo
-- ✅ Botão WhatsApp flutuante
+- 🎨 **Editor Visual Drag-and-Drop** - Crie sites arrastando componentes
+- ⚡ **Deploy Automático** - Site no ar em 5 minutos
+- 🧮 **Calculadoras Solares Avançadas** - Fórmulas reais por estado brasileiro
+- 📊 **Sistema de Leads Inteligente** - Captura e qualificação automática
+- 💬 **Chatbot Especializado** - IA treinada para energia solar
+- 📱 **Templates Responsivos** - Otimizados para conversão
+- 🔗 **Integração WhatsApp** - Leads direto para seu WhatsApp
+- 📈 **Dashboard Analytics** - Métricas de performance em tempo real
 
-### Landing Pages (Em desenvolvimento)
-- 🔄 LP Energia Solar (focada em conversão)
-- 🔄 LP Mobilidade Elétrica (focada em vendas)
+## 🎯 Público-Alvo
 
-## 🎨 Identidade Visual
+- Empresas de energia solar (pequenas e médias)
+- Instaladores independentes
+- Distribuidores de equipamentos
+- Consultores em energia renovável
 
-Cores principais da marca Nova Era:
-- **Azul Primário**: #0284c7
-- **Amarelo**: #facc15
-- **Azul Escuro**: #0c4a6e
+## 🛠️ Tecnologias
 
-## 📦 Instalação
+- **Frontend:** Next.js 14 + TypeScript
+- **Styling:** Tailwind CSS + Framer Motion
+- **Backend:** Firebase (Firestore + Auth)
+- **Deploy:** Vercel
+- **IA:** OpenAI GPT-3.5
 
-```bash
-# Instalar dependências
-npm install
+## 🚀 Como Usar
 
-# Rodar em desenvolvimento
-npm run dev
+1. **Registre-se** na plataforma
+2. **Escolha um template** de energia solar
+3. **Personalize** com drag-and-drop
+4. **Configure** calculadoras e formulários
+5. **Deploy automático** - seu site fica no ar!
 
-# Build para produção
-npm run build
+## 📊 Diferenciais Competitivos
 
-# Iniciar produção
-npm start
-```
+- ⚡ **Velocidade:** Site em 5 minutos (vs semanas)
+- 🎯 **Especialização:** 100% energia solar (vs genérico)
+- 🤖 **Automação:** Leads automáticos (vs manual)
+- 📈 **Conversão:** Templates otimizados (vs básicos)
 
-## 🌐 Acesso
+## 🏆 Builders Month 2024
 
-- **Desenvolvimento**: http://localhost:3000
-- **Produção**: [Link após deploy]
+Projeto desenvolvido para a competição **Builders Month 2024** - uma solução inovadora que democratiza a presença digital para empresas de energia solar.
 
-## 📱 Contatos da Empresa
+## 📝 Licença
 
-- **Telefone 1**: (14) 9 9820-5972
-- **Telefone 2**: (43) 9 9617-5005
-- **Email**: novaera.solar.projetos@gmail.com
-- **Endereço**: Rua Coronel Joaquim Piza, 581 - Garça / SP
+MIT License - veja [LICENSE](LICENSE) para detalhes.
 
-## 🎯 Próximos Passos
+## 👨‍💻 Desenvolvedor
 
-1. ✅ Site principal completo e funcional
-2. 🔄 Landing Page - Energia Solar
-3. 🔄 Landing Page - Mobilidade Elétrica
-4. 🔄 Implementar tracking (Meta Pixel, Google Analytics)
-5. 🔄 Otimizações de SEO
-6. 🔄 Deploy no Vercel
+**Antonio Nascimento** - Desenvolvedor Full-Stack + Growth Hacker
 
-## 📝 Estrutura do Projeto
+---
 
-```
-.
-├── app/
-│   ├── layout.tsx          # Layout principal
-│   ├── page.tsx            # Página home
-│   └── globals.css         # Estilos globais
-├── components/
-│   ├── Header.tsx          # Cabeçalho
-│   ├── Hero.tsx            # Seção hero
-│   ├── SimuladorSolar.tsx  # Simulador interativo
-│   ├── ComoFunciona.tsx    # Como funciona
-│   ├── PorqueEscolher.tsx  # Benefícios
-│   ├── Projetos.tsx        # Galeria de projetos
-│   ├── FormularioOrcamento.tsx
-│   ├── MobilidadeEletrica.tsx
-│   ├── Depoimentos.tsx     # Depoimentos
-│   ├── CentroEducacional.tsx
-│   ├── SobreNos.tsx        # Sobre a empresa
-│   ├── Contato.tsx         # Contato
-│   ├── Footer.tsx          # Rodapé
-│   └── WhatsAppButton.tsx  # Botão flutuante
-├── public/                 # Arquivos estáticos
-├── package.json
-└── README.md
-```
-
-## 🤝 Desenvolvedores
-
-Desenvolvido com 💙💛 para a Nova Era Energia Solar
-
-## 📄 Licença
-
-Todos os direitos reservados © 2024 Nova Era Energia Solar
-
+*Transformando a energia solar em oportunidades digitais* 🌞⚡

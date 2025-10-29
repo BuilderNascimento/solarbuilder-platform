@@ -4,7 +4,6 @@
 /node_modules
 /.pnp
 .pnp.js
-.yarn/install-state.gz
 
 # testing
 /coverage
@@ -27,10 +26,6 @@ yarn-error.log*
 
 # local env files
 .env*.local
-.env.local
-.env.development.local
-.env.test.local
-.env.production.local
 
 # vercel
 .vercel
@@ -42,24 +37,6 @@ next-env.d.ts
 # IDE
 .vscode/
 .idea/
-*.swp
-*.swo
-*~
 
 # OS
 Thumbs.db
-.DS_Store
-
-# Logs
-logs
-*.log
-
-# Backup files
-*.backup
-*.bak
-*.old
-
-# Temporary files
-.tmp/
-temp/
-tmp/
